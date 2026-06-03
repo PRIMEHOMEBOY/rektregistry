@@ -1,0 +1,24 @@
+{
+  "name": "rektregistry",
+  "version": "1.0.0",
+  "description": "A public registry of rekt, exploited, and deprecated smart contracts",
+  "scripts": {
+    "compile":      "hardhat compile",
+    "test":         "hardhat test",
+    "deploy:litvm": "hardhat run scripts/deploy.js --network litvm",
+    "node":         "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "frontend":     "cd frontend && npm run dev"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@nomicfoundation/hardhat-ethers":  "^3.0.0",
+    "hardhat": "^2.22.0",
+    "dotenv":  "^16.4.0",
+    "chai":    "^4.3.0",
+    "ethers":  "^6.11.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
