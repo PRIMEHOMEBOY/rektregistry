@@ -10,7 +10,7 @@ contract RektRegistry is ReentrancyGuard, Ownable {
     uint256 public constant VALIDATION_FEE   = 0.001 ether;
     uint256 public constant SUBMITTER_REWARD = 0.02 ether;
     uint256 public constant VALIDATOR_BONUS  = 0.0005 ether;
-    uint256 public constant MIN_VALIDATIONS  = 5;
+    uint256 public constant MIN_VALIDATIONS  = 50;
 
     enum Status { Pending, Confirmed, Rejected }
     enum Vote   { None, Confirm, Reject }
